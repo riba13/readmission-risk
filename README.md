@@ -38,16 +38,17 @@ The target is converted to a binary label: `1` = readmitted within 30 days, `0` 
 
 | Model | ROC-AUC |
 |---|---|
-| Logistic Regression | *(fill in after running)* |
-| Random Forest | *(fill in after running)* |
-
-*(Update this table after running the notebook)*
+| Logistic Regression | 0.633 |
+| Random Forest | 0.597 |
 
 ---
 
 ## Key Findings
 
-*(Fill this in after running the notebook. Answer: which features matter most? What does the model get right and wrong? What surprised you?)*
+Top features: num_lab_procedures, num_medications, time_in_hospital
+Sicker patients get more tests, more medications, and stay longer. 
+
+Logistic Regression outperformed Random Forest. This often happens when the dataset has class imbalance and limited informative features.
 
 ---
 
