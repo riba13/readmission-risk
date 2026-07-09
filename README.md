@@ -45,7 +45,7 @@ The target is converted to a binary label: `1` = readmitted within 30 days, `0` 
 
 ## Key Findings
 
-Top features: num_lab_procedures, num_medications, time_in_hospital
+Top features: num_lab_procedures, num_medications, time_in_hospital.
 Sicker patients get more tests, more medications, and stay longer. 
 
 Logistic Regression outperformed Random Forest. This often happens when the dataset has class imbalance and limited informative features.
@@ -61,61 +61,3 @@ Logistic Regression outperformed Random Forest. This often happens when the data
 - The model predicts correlation, not causation — it cannot tell us *why* a patient is at risk
 
 ---
-
-## Project Structure
-
-```
-readmission_project/
-│
-├── data/
-│   └── diabetic_data.csv          ← download from Kaggle (not committed to git)
-│
-├── notebooks/
-│   └── readmission_analysis.ipynb ← main analysis notebook
-│
-├── outputs/
-│   ├── target_distribution.png
-│   ├── missing_values.png
-│   ├── feature_distributions.png
-│   ├── confusion_matrices.png
-│   ├── roc_curves.png
-│   └── feature_importances.png
-│
-└── README.md
-```
-
----
-
-## How to Run
-
-```bash
-# 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/readmission-risk
-cd readmission-risk
-
-# 2. Install dependencies
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-
-# 3. Download the dataset from Kaggle and place in data/
-
-# 4. Launch the notebook
-jupyter notebook notebooks/readmission_analysis.ipynb
-```
-
----
-
-## Possible Next Steps
-
-- Add the 24 medication columns and compare results
-- Try XGBoost or a simple neural network
-- Use SHAP values to explain individual predictions
-- Perform temporal cross-validation (train on earlier years, test on later years)
-- Investigate whether the model performs equally well across age groups and admission types
-
----
-
-## Author
-
-**Bora Demi**  
-Senior Software Engineer | Transitioning to Research Software Engineering  
-[LinkedIn](https://linkedin.com/in/bora-demi-613b1395)
